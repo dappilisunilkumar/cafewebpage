@@ -1,0 +1,298 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-evenly;
+    height: 50px;
+    align-items: center;
+    background-color: black;
+    color: white;
+    position: sticky;
+    top: 0%;
+    z-index: 1;
+}
+
+.p1 {
+    height: 30px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.p1:hover {
+    background-color: gray;
+}
+
+.backgroundimg {
+    height: 600px;
+    background-image: url("https://www.w3schools.com/w3images/coffeehouse.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.para2 {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.p2 {
+    background-color: black;
+    color: white;
+    width: 200px;
+    text-align: center;
+
+}
+
+.p3 {
+    color: whitesmoke;
+
+}
+
+.head {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: xxx-large;
+    color: whitesmoke;
+    height: 90%;
+}
+
+.aboutcafe {
+    width: 498px;
+    margin-top: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.abouthead {
+    background-color: black;
+    color: whitesmoke;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 8%;
+    font-style: normal;
+}
+
+.cafe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.box {
+    height: 95px;
+    width: 6px;
+    /* border: 1px solid; */
+    background-color: rgb(209, 204, 204);
+}
+
+.cafe1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 510px;
+    background-color: rgb(239, 235, 235);
+}
+
+.para3 {
+    padding: 5px;
+}
+
+.cafebox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.image1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2%;
+}
+
+.para4 {
+    text-align: center;
+
+}
+
+.p4 {
+    margin-left: -14%;
+}
+
+.p5 {
+    margin-left: -19%;
+    line-height: 3;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.container1 {
+    display: flex;
+    justify-content: space-evenly;
+    background: white;
+    box-shadow: 0 0 20px rgba(219, 214, 214, 0.5);
+    height: 50px;
+    width: 510px;
+    align-items: center;
+}
+
+.headbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head1 {
+    text-align: center;
+    background-color: black;
+    color: whitesmoke;
+    padding: 3px;
+    width: 90px;
+    margin-top: 2%;
+}
+
+.eatbox {
+    display: flex;
+    flex-direction: column;
+    margin-left: 32%;
+    margin-top: 2%;
+    width: 510px;
+    height: 600px;
+    background-color: white;
+    margin: 50px auto;
+    border-radius: 2px;
+    box-shadow: 0 0 20px 1px rgba(219, 214, 214, 0.5);
+
+}
+.para5{
+    padding: 10px;
+    line-height: 3.3;
+}
+.head2 {
+    text-align: center;
+    background-color: black;
+    color: whitesmoke;
+    padding: 3px;
+    width: 150px;
+    margin-top: 2%;
+}
+.p6{
+  position: relative;
+  left: 32%;
+  margin-top: 2%;
+}
+.para6{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.para7{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 510px;
+    margin-top: 2%;
+
+}
+.p7{
+    margin-left: -19%;
+    line-height: 3;
+}
+span{
+    background-color: black;
+    color: whitesmoke;
+}
+.information{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.tags{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 510px;
+   
+}
+input{
+    width: 510px;
+    height: 50px;
+    padding: 10px;
+}
+button{
+    width: 120px;
+    height: 40px;
+    background-color: black;
+    color: whitesmoke;
+    margin-left: -77%;
+}
+.footter{
+   
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 140px;
+    margin-top: 2%;
+    background-color: rgb(246, 248, 247);
+}
+.eat1{
+    text-decoration: none;
+    height: 30px;
+    width: 175px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: whitesmoke;
+    /* border: 1px solid ; */
+    /* background-color: black; */
+    margin-left: -20%;
+    padding: 7px;
+    color: black;
+}
+.eat1:hover{
+    background-color: black;
+    color: whitesmoke;
+}
+.eat2{
+    text-decoration: none;
+    height: 30px;
+    width: 175px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: black;
+    /* border: 1px solid ; */
+    /* background-color: black; */
+    /* margin-left: -35%; */
+}
+.eat2:hover{
+     background-color: black;
+     color: white;
+}
